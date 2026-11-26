@@ -1,0 +1,7 @@
+interface:
+  display_name: "Fashion Video"
+  short_description: "女装商品图到带货脚本与图生视频分镜流程"
+  default_prompt: "使用 $fashion-video 根据女装商品图片生成带货视频脚本，并在人工审核通过后转换为多镜头图生视频提示词。"
+policy:
+  allow_implicit_invocation: true
+
